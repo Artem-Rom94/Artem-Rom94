@@ -125,3 +125,12 @@
 | 2 | **Подготовка стенда нагрузочного тестирования** | [📄 Задание](https://github.com/netology-code/loadqa-homeworks/blob/main/2.Load%20environment/homework_lecture2.md) | [📝 Решение](https://github.com/Artem-Rom94/load-testing-stand) |
 | 3 | **Создание нагрузочных тестов WEB**             | [📄 Задание](https://gitverse.ru/netology/loadqa-homeworks/content/main/3.Load%20web/homework_lecture3.md) | [📝 Решение](https://github.com/Artem-Rom94/load-testing-homework-3) |
 | 4 | **Проведение нагрузочного тестирования DB**    | [📄 Задание](https://gitverse.ru/netology/loadqa-homeworks/content/main/4.Load%20db/homework_lecture4.md) | [📝 Решение](https://github.com/Artem-Rom94/netology-hw4-db-load-testing) |
+
+---
+### **🌐 Тестирование безопасности**
+
+| № | Название работы | Задание | Решение |
+|:-:|:---|:---|:---|
+| 1 | **Введение в тестирование безопасности** | [📄 Задание](https://gitverse.ru/netology/ibqa-homeworks/content/main/1.%20Intro/homework_lecture1.md) | [📝 Решение](https://docs.google.com/document/d/1PpdnF44_HFYeQWLYY0xdtA4-MaJVc6yCp7hJFtlPEPo/edit?tab=t.0#heading=h.x9kprjxgaf9y) |
+| 2 | **Инъекции и уязвимости на уровне ОС** | [📄 Задание](https://gitverse.ru/netology/ibqa-homeworks/content/main/2.%20Injections%20and%20vulnerabilities/homework_lecture2.md) | [📝 Решение](https://docs.google.com/spreadsheets/d/1lJrAO5Fa1jRBG123Jx8XdprQDLyQ8eECSGut5j36aoQ/edit?gid=0#gid=0) |
+| 3 | **SQL, XSS, Code и другие инъекции** | [📄 Задание](https://gitverse.ru/netology/ibqa-homeworks/content/main/3.%20SQL_XSS_Code/homework_lecture3.md) | [📝 Решение](https://docs.google.com/spreadsheets/d/1aR1jRdwYTRtuD_89EE949312uWixYfOPZB15W31k5UI/edit?gid=0#gid=0) |
